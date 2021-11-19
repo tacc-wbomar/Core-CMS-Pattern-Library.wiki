@@ -20,7 +20,7 @@ Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-a
 
 # 1. Update the `README.md`
 
-1. Replace the ___ in "UI Patterns (powered by ___)" with the software used.
+1. Replace the ___ in "CMS UI Patterns (powered by ___)" with the software used.
 2. Add to the "Requirements" section.
 3. (as helpful) Add more (after "Quick Start" section).
 
