@@ -20,8 +20,9 @@ Follow [GitHub documentation](https://docs.github.com/en/repositories/creating-a
 
 # 1. Update the `README.md`
 
-1. Add to the `README.md` "Requirements" section.
-2. (as helpful) Add to the `README.md` (after "Quick Start" section).
+1. Replace the ___ in "UI Patterns (powered by ___)" with the software used.
+2. Add to the "Requirements" section.
+3. (as helpful) Add more (after "Quick Start" section).
 
 # 2. Implement Pattern Library
 
